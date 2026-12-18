@@ -21,7 +21,7 @@ Day to day, that means writing server-side code, solving algorithmic problems, a
         <br />
         <strong>Languages</strong>
         <br /><br />
-        <img src="https://skillicons.dev/icons?i=cpp,js,ts&theme=dark" alt="C++, JavaScript, TypeScript" />
+        <img src="https://skillicons.dev/icons?i=cpp,js,ts,py&theme=dark" alt="C++, JavaScript, TypeScript, Python" />
         <br /><br />
       </td>
       <td align="center">
