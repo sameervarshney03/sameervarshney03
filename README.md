@@ -102,3 +102,17 @@ Day to day, that means writing server-side code, solving algorithmic problems, a
   <br /><br />
   <sub>Thanks for stopping by.</sub>
 </div>
+
+## Currently
+
+- **Frontend Developer Intern @ LeedfinTech** (remote, Dec 2026–present) — React, TypeScript, Tailwind CSS, GSAP
+- Open-source contributor — 2 merged PRs in [cosmo-datamind](https://github.com/cosmoplat-opensource/cosmo-datamind): [#61](https://github.com/cosmoplat-opensource/cosmo-datamind/pull/61) (config robustness + tests) and [#69](https://github.com/cosmoplat-opensource/cosmo-datamind/pull/69) (English UI / i18n)
+- Runner-up, HackSecure 2026 National Hackathon (NIT Hamirpur)
+
+## Featured Projects
+
+- **DevVault** — MERN repository-management platform with AWS S3 storage, issue tracking and pull requests
+- **DevMatch** — developer matching app with React, Redux Toolkit and JWT auth in HttpOnly cookies
+- **SentinelAI** — on-device Android malware detection with classical ML (Scikit-learn, TensorFlow Lite)
+
+Portfolio: https://sameervarshney.vercel.app/
