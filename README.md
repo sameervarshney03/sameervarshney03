@@ -97,11 +97,7 @@ Day to day, that means writing server-side code, solving algorithmic problems, a
 
 <br /><br /><br />
 
-<div align="center">
-  <img src="./assets/background.svg" alt="" width="100%" />
-  <br /><br />
-  <sub>Thanks for stopping by.</sub>
-</div>
+
 
 ## Currently
 
@@ -115,3 +111,9 @@ Day to day, that means writing server-side code, solving algorithmic problems, a
 - **SentinelAI** — on-device Android malware detection with classical ML (Scikit-learn, TensorFlow Lite)
 
 Portfolio: https://sameervarshney.vercel.app/
+
+<div align="center">
+  <img src="./assets/background.svg" alt="" width="100%" />
+  <br /><br />
+  <sub>Thanks for stopping by.</sub>
+</div>
