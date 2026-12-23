@@ -106,7 +106,6 @@ Day to day, that means writing server-side code, solving algorithmic problems, a
 ## Currently
 
 - **Frontend Developer Intern @ LeedfinTech** (remote, Dec 2026–present) — React, TypeScript, Tailwind CSS, GSAP
-- Open-source contributor — 2 merged PRs in [cosmo-datamind](https://github.com/cosmoplat-opensource/cosmo-datamind): [#61](https://github.com/cosmoplat-opensource/cosmo-datamind/pull/61) (config robustness + tests) and [#69](https://github.com/cosmoplat-opensource/cosmo-datamind/pull/69) (English UI / i18n)
 - Runner-up, HackSecure 2026 National Hackathon (NIT Hamirpur)
 
 ## Featured Projects
